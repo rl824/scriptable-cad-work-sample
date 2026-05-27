@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Scriptable CAD Work Sample</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav" aria-label="Project links">
+        <a href="#overview">Overview</a>
+        <a href="#parameters">Parameters</a>
+        <a href="#validation">Validation</a>
+        <a href="#repository">Repository</a>
+      </nav>
+      <div class="hero-content">
+        <p class="eyebrow">Parametric CAD / AEC Work Sample</p>
+        <h1>Scriptable CAD Work Sample</h1>
+        <p>
+          A self-directed portfolio project modeling a parametric desk cable
+          management clamp and mounting bracket with OpenSCAD and FreeCAD Python.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section id="overview" class="section">
+        <div>
+          <h2>Project Overview</h2>
+          <p>
+            This sample demonstrates a practical engineering-style CAD object:
+            a mounting plate with rounded screw holes and a raised U-shaped
+            cable channel for under-desk or workbench cable organization.
+          </p>
+          <p>
+            The project is intentionally scoped as a beginner CAD work sample
+            from a Computer Science student / incoming software engineer. It
+            focuses on reproducible modeling, clear parameters, documentation,
+            and validation habits.
+          </p>
+        </div>
+        <div class="placeholder">
+          Add screenshot of OpenSCAD render here
+        </div>
+      </section>
+
+      <section class="section muted">
+        <div>
+          <h2>What This Demonstrates</h2>
+          <ul>
+            <li>Scriptable geometry using OpenSCAD modules.</li>
+            <li>FreeCAD Python generation with basic solids and boolean cuts.</li>
+            <li>Named parameters for dimensions and design iteration.</li>
+            <li>Documentation that separates portfolio scope from fabrication readiness.</li>
+            <li>Validation thinking across visual, dimensional, and export checks.</li>
+          </ul>
+        </div>
+        <div class="placeholder">
+          Add screenshot of FreeCAD model here
+        </div>
+      </section>
+
+      <section class="section compact">
+        <h2>Tools Used</h2>
+        <div class="tool-grid">
+          <article>
+            <h3>OpenSCAD</h3>
+            <p>Dependency-free parametric model using modules, unions, and boolean cuts.</p>
+          </article>
+          <article>
+            <h3>FreeCAD Python</h3>
+            <p>Scripted solid generation using Part primitives and document export.</p>
+          </article>
+          <article>
+            <h3>Documentation</h3>
+            <p>README, portfolio summary, and validation checklist for review readiness.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="parameters" class="section">
+        <div>
+          <h2>Parameterized Design</h2>
+          <p>
+            The model exposes core dimensions such as plate width, plate depth,
+            plate thickness, clamp height, screw spacing, screw hole diameter,
+            wall thickness, and cable channel size.
+          </p>
+          <p>
+            These parameters make it possible to adjust the concept while keeping
+            the design intent visible and reviewable in source control.
+          </p>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Default</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Plate width</td><td>80 mm</td></tr>
+            <tr><td>Plate depth</td><td>38 mm</td></tr>
+            <tr><td>Plate thickness</td><td>4 mm</td></tr>
+            <tr><td>Clamp height</td><td>28 mm</td></tr>
+            <tr><td>Channel width</td><td>34 mm</td></tr>
+            <tr><td>Channel radius</td><td>3 mm</td></tr>
+            <tr><td>Screw spacing</td><td>55 mm</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="validation" class="section muted">
+        <div>
+          <h2>Validation Approach</h2>
+          <p>
+            The checklist covers OpenSCAD rendering, FreeCAD generation,
+            dimensional consistency, visual review, export checks, and common
+            failure modes such as invalid parameter combinations.
+          </p>
+          <p>
+            This is not a certified mechanical design. Dimensions are
+            illustrative and should be reviewed before fabrication.
+          </p>
+        </div>
+      </section>
+
+      <section id="repository" class="section compact">
+        <h2>Repository Link</h2>
+        <p>
+          GitHub: <a href="#">paste repository URL here</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
